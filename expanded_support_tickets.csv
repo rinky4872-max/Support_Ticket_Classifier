@@ -1,0 +1,80 @@
+ticket_id,ticket_text,category
+1,My order has not arrived yet,Delivery
+2,My package is delayed by five days,Delivery
+3,I want to know my order delivery status,Delivery
+4,The courier has not delivered my laptop,Delivery
+5,My shipment is missing,Delivery
+6,I returned my product but have not received a refund,Refund
+7,Please process my refund immediately,Refund
+8,My refund is still pending,Refund
+9,I want my money back for the cancelled order,Refund
+10,Refund amount has not been credited,Refund
+11,Money was deducted twice from my account,Payment
+12,My payment transaction failed,Payment
+13,I was charged an incorrect amount,Payment
+14,Payment is showing pending,Payment
+15,I cannot complete my online payment,Payment
+16,The laptop screen is not working,Product
+17,My headphones arrived damaged,Product
+18,The product quality is very poor,Product
+19,My mobile battery drains quickly,Product
+20,The item received is defective,Product
+21,I cannot log in to my account,Account
+22,I forgot my account password,Account
+23,Please update my registered email address,Account
+24,My account has been locked,Account
+25,I cannot change my account details,Account
+26,I am still waiting for my refund,Refund
+27,My refund request has not been processed,Refund
+28,The returned product refund is pending,Refund
+29,I have not received my money back,Refund
+30,My package has not arrived,Delivery
+31,Order delivery is delayed,Delivery
+32,Shipment is missing,Delivery
+33,Delivery agent did not contact me,Delivery
+34,I have not received my parcel,Delivery
+35,My order is stuck in transit,Delivery
+36,Tracking shows no movement,Delivery
+37,The courier has not delivered my order,Delivery
+38,My package was sent to the wrong address,Delivery
+39,I need an update on my delayed shipment,Delivery
+40,My refund has not been received,Refund
+41,Refund amount is not credited,Refund
+42,I cancelled my order but got no refund,Refund
+43,Please process my refund,Refund
+44,Refund is still pending,Refund
+45,I am waiting for my money back,Refund
+46,The returned item refund is missing,Refund
+47,My refund request was rejected,Refund
+48,Refund status has not changed,Refund
+49,I received only a partial refund,Refund
+50,My payment failed during checkout,Payment
+51,Money was deducted but payment failed,Payment
+52,I cannot complete the transaction,Payment
+53,Payment gateway is not working,Payment
+54,I was charged twice for one order,Payment
+55,My card payment was declined,Payment
+56,UPI transaction is pending,Payment
+57,Payment confirmation was not received,Payment
+58,The transaction failed unexpectedly,Payment
+59,I cannot pay using my debit card,Payment
+60,The product arrived damaged,Product
+61,My laptop screen is broken,Product
+62,The item is not working properly,Product
+63,I received a defective product,Product
+64,Product quality is very poor,Product
+65,The device stopped working,Product
+66,The product is missing some parts,Product
+67,The item does not match its description,Product
+68,My headphones have no sound,Product
+69,The product has a manufacturing defect,Product
+70,Please reset my password,Account
+71,My account is locked,Account
+72,I cannot update my profile,Account
+73,My account verification failed,Account
+74,I forgot my login password,Account
+75,I cannot access my account,Account
+76,My registered email is incorrect,Account
+77,I am unable to change my phone number,Account
+78,My account has been suspended,Account
+79,My account login is not working,Account

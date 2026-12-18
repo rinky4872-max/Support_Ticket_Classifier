@@ -1,0 +1,32 @@
+
+ticket_id,ticket_text,category
+1,My order has not arrived yet,Delivery
+2,My package is delayed by five days,Delivery
+3,I want to know my order delivery status,Delivery
+4,The courier has not delivered my laptop,Delivery
+5,My shipment is missing,Delivery
+6,I returned my product but have not received a refund,Refund
+7,Please process my refund immediately,Refund
+8,My refund is still pending,Refund
+9,I want my money back for the cancelled order,Refund
+10,Refund amount has not been credited,Refund
+11,Money was deducted twice from my account,Payment
+12,My payment transaction failed,Payment
+13,I was charged an incorrect amount,Payment
+14,Payment is showing pending,Payment
+15,I cannot complete my online payment,Payment
+16,The laptop screen is not working,Product
+17,My headphones arrived damaged,Product
+18,The product quality is very poor,Product
+19,My mobile battery drains quickly,Product
+20,The item received is defective,Product
+21,I cannot log in to my account,Account
+22,I forgot my account password,Account
+23,Please update my registered email address,Account
+24,My account has been locked,Account
+25,I cannot change my account details,Account
+26,I am still waiting for my refund,Refund
+27,My refund request has not been processed,Refund
+28,The returned product refund is pending,Refund
+29,I have not received my money back,Refund
+30,Please process my refund immediately,Refund

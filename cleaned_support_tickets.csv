@@ -1,0 +1,26 @@
+ticket_id,ticket_text,category,cleaned_text
+1,My order has not arrived yet,Delivery,my order has not arrived yet
+2,My package is delayed by five days,Delivery,my package is delayed by five days
+3,I want to know my order delivery status,Delivery,i want to know my order delivery status
+4,The courier has not delivered my laptop,Delivery,the courier has not delivered my laptop
+5,My shipment is missing,Delivery,my shipment is missing
+6,I returned my product but have not received a refund,Refund,i returned my product but have not received a refund
+7,Please process my refund immediately,Refund,please process my refund immediately
+8,My refund is still pending,Refund,my refund is still pending
+9,I want my money back for the cancelled order,Refund,i want my money back for the cancelled order
+10,Refund amount has not been credited,Refund,refund amount has not been credited
+11,Money was deducted twice from my account,Payment,money was deducted twice from my account
+12,My payment transaction failed,Payment,my payment transaction failed
+13,I was charged an incorrect amount,Payment,i was charged an incorrect amount
+14,Payment is showing pending,Payment,payment is showing pending
+15,I cannot complete my online payment,Payment,i can not complete my online payment
+16,The laptop screen is not working,Product,the laptop screen is not working
+17,My headphones arrived damaged,Product,my headphones arrived damaged
+18,The product quality is very poor,Product,the product quality is very poor
+19,My mobile battery drains quickly,Product,my mobile battery drains quickly
+20,The item received is defective,Product,the item received is defective
+21,I cannot log in to my account,Account,i can not log in to my account
+22,I forgot my account password,Account,i forgot my account password
+23,Please update my registered email address,Account,please update my registered email address
+24,My account has been locked,Account,my account has been locked
+25,I cannot change my account details,Account,i can not change my account details
